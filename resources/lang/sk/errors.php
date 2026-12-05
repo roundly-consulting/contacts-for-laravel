@@ -13,4 +13,6 @@ return [
     'primary_trashed' => 'Odstránený kontakt nemôže byť primárny.',
     'unknown_relationship_kind' => 'Neznámy druh vzťahu [:kind].',
     'related_to_self' => 'Kontakt nemôže byť vo vzťahu sám so sebou.',
+    'contact_not_found' => 'Kontakt s kľúčom [:id] neexistuje.',
+    'unsupported_owner_key' => 'Vlastník [:owner] má kľúč, ktorý tabuľka kontaktov nedokáže uložiť (CONTACTS_KEY_TYPE je :type).',
 ];
