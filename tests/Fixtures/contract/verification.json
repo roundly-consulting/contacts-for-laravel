@@ -1,0 +1,12 @@
+{
+    "code": {
+        "plain": "123456",
+        "wrong": "123457",
+        "hash": "$2y$04$STjhUUh8z2DkIA2A/Yg5BeY9LnSzjU5byVCZM/jUPxDAAQb8kWKu6"
+    },
+    "token": {
+        "plain": "abababababababababababababababababababababababababababababababababababab",
+        "longer": "ababababababababababababababababababababababababababababababababababababcd",
+        "hash": "$2y$04$skQIW1ylNrYR.qQFdbVS2.5XPnBToZg7g65UK9PW78HaFNqA3I6L."
+    }
+}

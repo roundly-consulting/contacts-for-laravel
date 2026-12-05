@@ -1,0 +1,158 @@
+{
+    "defaults": [
+        {
+            "type": "email",
+            "icon": "envelope",
+            "label": "Email"
+        },
+        {
+            "type": "phone",
+            "icon": "phone",
+            "label": "Phone"
+        },
+        {
+            "type": "address",
+            "icon": "map-pin",
+            "label": "Address"
+        },
+        {
+            "type": "url",
+            "icon": "globe-alt",
+            "label": "Website"
+        },
+        {
+            "type": "social",
+            "icon": "at-symbol",
+            "label": "Social"
+        },
+        {
+            "type": "custom",
+            "icon": "identification",
+            "label": "Other"
+        }
+    ],
+    "kinds": [
+        {
+            "locale": "en",
+            "kind": "email",
+            "type": "email",
+            "label": "Email",
+            "icon": "envelope"
+        },
+        {
+            "locale": "en",
+            "kind": "phone",
+            "type": "phone",
+            "label": "Phone",
+            "icon": "device-phone-mobile"
+        },
+        {
+            "locale": "en",
+            "kind": "address",
+            "type": "address",
+            "label": "Address",
+            "icon": "map-pin"
+        },
+        {
+            "locale": "en",
+            "kind": "url",
+            "type": "url",
+            "label": "Website",
+            "icon": "globe-alt"
+        },
+        {
+            "locale": "en",
+            "kind": "social",
+            "type": "social",
+            "label": "Social",
+            "icon": "at-symbol"
+        },
+        {
+            "locale": "en",
+            "kind": "custom",
+            "type": "custom",
+            "label": "Other",
+            "icon": "identification"
+        },
+        {
+            "locale": "en",
+            "kind": "whatsapp",
+            "type": "custom",
+            "label": "WhatsApp",
+            "icon": "chat-bubble"
+        },
+        {
+            "locale": "en",
+            "kind": "telegram",
+            "type": "custom",
+            "label": "Other",
+            "icon": "identification"
+        },
+        {
+            "locale": "sk",
+            "kind": "email",
+            "type": "email",
+            "label": "E-mail",
+            "icon": "envelope"
+        },
+        {
+            "locale": "sk",
+            "kind": "phone",
+            "type": "phone",
+            "label": "Telefón",
+            "icon": "device-phone-mobile"
+        },
+        {
+            "locale": "sk",
+            "kind": "address",
+            "type": "address",
+            "label": "Adresa",
+            "icon": "map-pin"
+        },
+        {
+            "locale": "sk",
+            "kind": "url",
+            "type": "url",
+            "label": "Webová stránka",
+            "icon": "globe-alt"
+        },
+        {
+            "locale": "sk",
+            "kind": "social",
+            "type": "social",
+            "label": "Sociálna sieť",
+            "icon": "at-symbol"
+        },
+        {
+            "locale": "sk",
+            "kind": "custom",
+            "type": "custom",
+            "label": "Iné",
+            "icon": "identification"
+        },
+        {
+            "locale": "sk",
+            "kind": "whatsapp",
+            "type": "custom",
+            "label": "WhatsApp",
+            "icon": "chat-bubble"
+        },
+        {
+            "locale": "sk",
+            "kind": "telegram",
+            "type": "custom",
+            "label": "Iné",
+            "icon": "identification"
+        }
+    ],
+    "errors": {
+        "en": {
+            "invalid_value": "The given value is not a valid whatsapp contact.",
+            "structured_address_kind": "A structured address can only be attached to an address contact (got: email)."
+        },
+        "sk": {
+            "invalid_value": "Zadaná hodnota nie je platný kontakt typu „whatsapp“.",
+            "structured_address_kind": "Štruktúrovanú adresu je možné pripojiť iba ku kontaktu typu adresa (zadaný typ: email)."
+        }
+    }
+}

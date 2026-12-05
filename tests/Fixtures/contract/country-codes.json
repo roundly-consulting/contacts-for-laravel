@@ -1,0 +1,114 @@
+{
+    "cases": [
+        {
+            "input": "421",
+            "digits": "421",
+            "valid": true
+        },
+        {
+            "input": "+421",
+            "digits": "421",
+            "valid": true
+        },
+        {
+            "input": " +421 ",
+            "digits": "421",
+            "valid": true
+        },
+        {
+            "input": "1-264",
+            "digits": "1264",
+            "valid": true
+        },
+        {
+            "input": "1 264",
+            "digits": "1264",
+            "valid": true
+        },
+        {
+            "input": "+1 264",
+            "digits": "1264",
+            "valid": true
+        },
+        {
+            "input": "1",
+            "digits": "1",
+            "valid": true
+        },
+        {
+            "input": "9999",
+            "digits": "9999",
+            "valid": true
+        },
+        {
+            "input": "12345",
+            "digits": null,
+            "valid": false
+        },
+        {
+            "input": "0421",
+            "digits": null,
+            "valid": false
+        },
+        {
+            "input": "0",
+            "digits": null,
+            "valid": false
+        },
+        {
+            "input": "SK",
+            "digits": null,
+            "valid": false
+        },
+        {
+            "input": "sk",
+            "digits": null,
+            "valid": false
+        },
+        {
+            "input": "",
+            "digits": null,
+            "valid": true
+        },
+        {
+            "input": "  ",
+            "digits": null,
+            "valid": true
+        },
+        {
+            "input": "+",
+            "digits": null,
+            "valid": false
+        },
+        {
+            "input": "4 2 1",
+            "digits": "421",
+            "valid": true
+        },
+        {
+            "input": "+-",
+            "digits": null,
+            "valid": false
+        },
+        {
+            "input": "42a",
+            "digits": null,
+            "valid": false
+        },
+        {
+            "input": "++421",
+            "digits": null,
+            "valid": false
+        },
+        {
+            "input": "421+",
+            "digits": null,
+            "valid": false
+        },
+        {
+            "input": "١٢٣",
+            "digits": null,
+            "valid": false
+        }
+    ]
+}

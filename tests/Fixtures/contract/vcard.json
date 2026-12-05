@@ -1,0 +1,168 @@
+{
+    "scenarios": [
+        {
+            "name": "every kind with registered labels",
+            "full_name": "Jane Doe",
+            "structured": null,
+            "contacts": [
+                {
+                    "type": "email",
+                    "value": "jane@example.com",
+                    "label": "Work"
+                },
+                {
+                    "type": "phone",
+                    "value": "+421900000000",
+                    "label": "Mobile"
+                },
+                {
+                    "type": "phone",
+                    "value": "+421900000002",
+                    "label": "fax"
+                },
+                {
+                    "type": "url",
+                    "value": "https://example.com",
+                    "label": "Blog"
+                },
+                {
+                    "type": "address",
+                    "value": "12 Main St",
+                    "label": "HOME"
+                },
+                {
+                    "type": "social",
+                    "value": "@jane",
+                    "label": "Twitter"
+                },
+                {
+                    "type": "custom",
+                    "value": "note, with; separators",
+                    "label": "Other"
+                },
+                {
+                    "type": "whatsapp",
+                    "value": "+421900000001",
+                    "label": null
+                }
+            ],
+            "vcard": "BEGIN:VCARD\r\nVERSION:3.0\r\nN:Jane Doe;;;;\r\nFN:Jane Doe\r\nEMAIL;TYPE=work:jane@example.com\r\nTEL;TYPE=cell:+421900000000\r\nTEL;TYPE=fax:+421900000002\r\nitem1.URL:https://example.com\r\nitem1.X-ABLabel:Blog\r\nADR;TYPE=home:;;12 Main St;;;;\r\nNOTE:@jane\r\nNOTE:note\\, with\\; separators\r\nNOTE:+421900000001\r\nEND:VCARD\r\n"
+        },
+        {
+            "name": "free-text labels and escaping",
+            "full_name": "Jane\r\nDoe",
+            "structured": null,
+            "contacts": [
+                {
+                    "type": "phone",
+                    "value": "+421900000001",
+                    "label": "Office, main"
+                },
+                {
+                    "type": "email",
+                    "value": "desk@example.com",
+                    "label": "Front desk; \"A\""
+                },
+                {
+                    "type": "address",
+                    "value": "12 Main St\r\nFlat 3\rBratislava\nSlovakia",
+                    "label": "  "
+                },
+                {
+                    "type": "url",
+                    "value": "https://maps.example.com/?q=48.14,17.10;z=12\u0001",
+                    "label": null
+                },
+                {
+                    "type": "custom",
+                    "value": "back\\slash\ttab\u0007bell",
+                    "label": null
+                },
+                {
+                    "type": "email",
+                    "value": "",
+                    "label": "Work"
+                },
+                {
+                    "type": "email",
+                    "value": null,
+                    "label": "Work"
+                }
+            ],
+            "vcard": "BEGIN:VCARD\r\nVERSION:3.0\r\nN:Jane\\nDoe;;;;\r\nFN:Jane\\nDoe\r\nitem1.TEL:+421900000001\r\nitem1.X-ABLabel:Office\\, main\r\nitem2.EMAIL:desk@example.com\r\nitem2.X-ABLabel:Front desk\\; \"A\"\r\nADR:;;12 Main St\\nFlat 3\\nBratislava\\nSlovakia;;;;\r\nURL:https://maps.example.com/?q=48.14,17.10;z=12\r\nNOTE:back\\\\slash\ttabbell\r\nEND:VCARD\r\n"
+        },
+        {
+            "name": "folding",
+            "full_name": null,
+            "structured": null,
+            "contacts": [
+                {
+                    "type": "address",
+                    "value": "Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruža € 😀",
+                    "label": null
+                },
+                {
+                    "type": "custom",
+                    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "label": null
+                },
+                {
+                    "type": "custom",
+                    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "label": null
+                },
+                {
+                    "type": "custom",
+                    "value": "žžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžž",
+                    "label": null
+                }
+            ],
+            "vcard": "BEGIN:VCARD\r\nVERSION:3.0\r\nN:Contact;;;;\r\nFN:Contact\r\nADR:;;Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruža € 😀 Žl\r\n tá ruža € 😀 Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruž\r\n a € 😀 Žltá ruža € 😀 Žltá ruža € 😀 Žltá ruža € \r\n 😀 Žltá ruža € 😀 Žltá ruža € 😀;;;;\r\nNOTE:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\nNOTE:xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\nNOTE:žžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžž\r\n žžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžž\r\n žžžžžžžž\r\nEND:VCARD\r\n"
+        },
+        {
+            "name": "structured name",
+            "full_name": null,
+            "structured": [
+                "Nováková, ml.",
+                "Jana",
+                "Mária",
+                "Dr.",
+                "PhD"
+            ],
+            "contacts": [
+                {
+                    "type": "email",
+                    "value": "jana@example.com",
+                    "label": "pref"
+                }
+            ],
+            "vcard": "BEGIN:VCARD\r\nVERSION:3.0\r\nN:Nováková\\, ml.;Jana;Mária;Dr.;PhD\r\nFN:Dr. Jana Mária Nováková\\, ml. PhD\r\nEMAIL;TYPE=pref:jana@example.com\r\nEND:VCARD\r\n"
+        },
+        {
+            "name": "structured name with a full name",
+            "full_name": "Jana N.",
+            "structured": [
+                "",
+                "Ada",
+                "",
+                "",
+                ""
+            ],
+            "contacts": [],
+            "vcard": "BEGIN:VCARD\r\nVERSION:3.0\r\nN:;Ada;;;\r\nFN:Jana N.\r\nEND:VCARD\r\n"
+        },
+        {
+            "name": "default name",
+            "full_name": "   ",
+            "structured": null,
+            "contacts": [
+                {
+                    "type": "custom",
+                    "value": "note",
+                    "label": "ignored"
+                }
+            ],
+            "vcard": "BEGIN:VCARD\r\nVERSION:3.0\r\nN:Contact;;;;\r\nFN:Contact\r\nNOTE:note\r\nEND:VCARD\r\n"
+        }
+    ]
+}

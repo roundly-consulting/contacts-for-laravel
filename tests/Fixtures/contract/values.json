@@ -1,0 +1,2237 @@
+{
+    "cases": [
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "jane@example.com",
+            "normalized": "jane@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": " A.Person@Example.COM ",
+            "normalized": "a.person@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user+tag@example.co.uk",
+            "normalized": "user+tag@example.co.uk",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user.name@sub.domain.org",
+            "normalized": "user.name@sub.domain.org",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "x@y",
+            "normalized": "x@y",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@localhost",
+            "normalized": "user@localhost",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "a@b.c",
+            "normalized": "a@b.c",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "1234567890@example.com",
+            "normalized": "1234567890@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "@example.com",
+            "normalized": "@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@",
+            "normalized": "user@",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user",
+            "normalized": "user",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@@example.com",
+            "normalized": "user@@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@exa mple.com",
+            "normalized": "user@exa mple.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": ".user@example.com",
+            "normalized": ".user@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user.@example.com",
+            "normalized": "user.@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "us..er@example.com",
+            "normalized": "us..er@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@.example.com",
+            "normalized": "user@.example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example..com",
+            "normalized": "user@example..com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example.com.",
+            "normalized": "user@example.com.",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@-example.com",
+            "normalized": "user@-example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example-.com",
+            "normalized": "user@example-.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@exa_mple.com",
+            "normalized": "user@exa_mple.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "\"quoted\"@example.com",
+            "normalized": "\"quoted\"@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "\"quoted space\"@example.com",
+            "normalized": "\"quoted space\"@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "\"unclosed@example.com",
+            "normalized": "\"unclosed@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "\"\"@example.com",
+            "normalized": "\"\"@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "\"a\\\"b\"@example.com",
+            "normalized": "\"a\\\"b\"@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "a\"b\"@example.com",
+            "normalized": "a\"b\"@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user(comment)@example.com",
+            "normalized": "user(comment)@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "(comment)user@example.com",
+            "normalized": "(comment)user@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@(comment)example.com",
+            "normalized": "user@(comment)example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example.com (comment)",
+            "normalized": "user@example.com (comment)",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "a(b@example.com",
+            "normalized": "a(b@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "a)b@example.com",
+            "normalized": "a)b@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example.com)",
+            "normalized": "user@example.com)",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@[127.0.0.1]",
+            "normalized": "user@[127.0.0.1]",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@[IPv6:2001:db8::1]",
+            "normalized": "user@[ipv6:2001:db8::1]",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@[IPv6:::1]",
+            "normalized": "user@[ipv6:::1]",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@[300.0.0.1]",
+            "normalized": "user@[300.0.0.1]",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@[1.2.3.4]x",
+            "normalized": "user@[1.2.3.4]x",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@[abc]",
+            "normalized": "user@[abc]",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@[1.2.3.4",
+            "normalized": "user@[1.2.3.4",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "üñîçøðé@example.com",
+            "normalized": "üñîçøðé@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@münchen.de",
+            "normalized": "user@münchen.de",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "Ünïcödé@ÉXAMPLE.COM",
+            "normalized": "ünïcödé@éxample.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@xn--mnchen-3ya.de",
+            "normalized": "user@xn--mnchen-3ya.de",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "a\\b@example.com",
+            "normalized": "a\\b@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "a\\@b@example.com",
+            "normalized": "a\\@b@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user name@example.com",
+            "normalized": "user name@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user\t@example.com",
+            "normalized": "user\t@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user @example.com",
+            "normalized": "user @example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@ example.com",
+            "normalized": "user@ example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example .com",
+            "normalized": "user@example .com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user,name@example.com",
+            "normalized": "user,name@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user;name@example.com",
+            "normalized": "user;name@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user<name@example.com",
+            "normalized": "user<name@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user>name@example.com",
+            "normalized": "user>name@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user:name@example.com",
+            "normalized": "user:name@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user[name@example.com",
+            "normalized": "user[name@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user]name@example.com",
+            "normalized": "user]name@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "!#$%&'*+-/=?^_`{|}~@example.com",
+            "normalized": "!#$%&'*+-/=?^_`{|}~@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@123.123.123.123",
+            "normalized": "user@123.123.123.123",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example.com/path",
+            "normalized": "user@example.com/path",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@exa\\mple.com",
+            "normalized": "user@exa\\mple.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "€@example.com",
+            "normalized": "€@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@exam€ple.com",
+            "normalized": "user@exam€ple.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example.c€m",
+            "normalized": "user@example.c€m",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user¡@example.com",
+            "normalized": "user¡@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user¿@example.com",
+            "normalized": "user¿@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@ex¿ample.com",
+            "normalized": "user@ex¿ample.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user\u0001@example.com",
+            "normalized": "user\u0001@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example.com",
+            "normalized": "user@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user name@example.com",
+            "normalized": "user name@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@exa--mple.com",
+            "normalized": "user@exa--mple.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@1example.com",
+            "normalized": "user@1example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example.123",
+            "normalized": "user@example.123",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@sub-.example.com",
+            "normalized": "user@sub-.example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@[]",
+            "normalized": "user@[]",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example.com@",
+            "normalized": "user@example.com@",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user..@example.com",
+            "normalized": "user..@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example.com.,",
+            "normalized": "user@example.com.,",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@e",
+            "normalized": "user@e",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@123",
+            "normalized": "user@123",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "İSTANBUL@example.com",
+            "normalized": "i̇stanbul@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "ﬀ@example.com",
+            "normalized": "ﬀ@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "\"quoted\\\"escape\"@example.com",
+            "normalized": "\"quoted\\\"escape\"@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "\"a b\"c@example.com",
+            "normalized": "\"a b\"c@example.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com",
+            "normalized": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com",
+            "normalized": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com",
+            "normalized": "user@aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com",
+            "normalized": "user@aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "normalized": "user@example.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "valid": true
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@example.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "normalized": "user@example.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.dddddddddddddddddddddddddddddddddddddddddddddddddddddddddd.com",
+            "normalized": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.dddddddddddddddddddddddddddddddddddddddddddddddddddddddddd.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd.com",
+            "normalized": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@üaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com",
+            "normalized": "user@üaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com",
+            "valid": false
+        },
+        {
+            "kind": "email",
+            "country_code": null,
+            "input": "user@üaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com",
+            "normalized": "user@üaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+421 900 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+421900123456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "0900 123 456",
+            "normalized": "0900123456",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "900 123 456",
+            "normalized": "900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "00421900123456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+44 (0)20 7946 0958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+44(0)2079460958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+44 (0) 20 7946 0958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "(0)20 7946 0958",
+            "normalized": "02079460958",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+1-264-555-0100",
+            "normalized": "+12645550100",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+421 900-123/456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+421 (900) 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "tel:+421900123456",
+            "normalized": "421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "abc",
+            "normalized": "abc",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "   ",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+",
+            "normalized": "+",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+0123456789",
+            "normalized": "+0123456789",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "0039 06 1234 5678",
+            "normalized": "+390612345678",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "06 1234 5678",
+            "normalized": "0612345678",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "1234567",
+            "normalized": "1234567",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "123456",
+            "normalized": "123456",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+123456789012345",
+            "normalized": "+123456789012345",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+1234567890123456",
+            "normalized": "+1234567890123456",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "  +421 900 123 456  ",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+٣٤٥ 900 123 456",
+            "normalized": "+900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "00",
+            "normalized": "+",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "0",
+            "normalized": "0",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "0000000000",
+            "normalized": "+00000000",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+421\t900\n123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": null,
+            "input": "+421 ext. 900 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+421 900 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+421900123456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "0900 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "900 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "00421900123456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+44 (0)20 7946 0958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+44(0)2079460958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+44 (0) 20 7946 0958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "(0)20 7946 0958",
+            "normalized": "+4212079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+1-264-555-0100",
+            "normalized": "+12645550100",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+421 900-123/456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+421 (900) 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "tel:+421900123456",
+            "normalized": "+421421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "abc",
+            "normalized": "abc",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "   ",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+",
+            "normalized": "+",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+0123456789",
+            "normalized": "+0123456789",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "0039 06 1234 5678",
+            "normalized": "+390612345678",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "06 1234 5678",
+            "normalized": "+421612345678",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "1234567",
+            "normalized": "+4211234567",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "123456",
+            "normalized": "+421123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+123456789012345",
+            "normalized": "+123456789012345",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+1234567890123456",
+            "normalized": "+1234567890123456",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "  +421 900 123 456  ",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+٣٤٥ 900 123 456",
+            "normalized": "+900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "00",
+            "normalized": "+",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "0",
+            "normalized": "+421",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "0000000000",
+            "normalized": "+00000000",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+421\t900\n123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "421",
+            "input": "+421 ext. 900 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+421 900 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+421900123456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "0900 123 456",
+            "normalized": "+390900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "900 123 456",
+            "normalized": "+39900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "00421900123456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+44 (0)20 7946 0958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+44(0)2079460958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+44 (0) 20 7946 0958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "(0)20 7946 0958",
+            "normalized": "+3902079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+1-264-555-0100",
+            "normalized": "+12645550100",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+421 900-123/456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+421 (900) 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "tel:+421900123456",
+            "normalized": "+39421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "abc",
+            "normalized": "abc",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "   ",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+",
+            "normalized": "+",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+0123456789",
+            "normalized": "+0123456789",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "0039 06 1234 5678",
+            "normalized": "+390612345678",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "06 1234 5678",
+            "normalized": "+390612345678",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "1234567",
+            "normalized": "+391234567",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "123456",
+            "normalized": "+39123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+123456789012345",
+            "normalized": "+123456789012345",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+1234567890123456",
+            "normalized": "+1234567890123456",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "  +421 900 123 456  ",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+٣٤٥ 900 123 456",
+            "normalized": "+900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "00",
+            "normalized": "+",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "0",
+            "normalized": "+390",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "0000000000",
+            "normalized": "+00000000",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+421\t900\n123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "39",
+            "input": "+421 ext. 900 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+421 900 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+421900123456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "0900 123 456",
+            "normalized": "+3780900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "900 123 456",
+            "normalized": "+378900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "00421900123456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+44 (0)20 7946 0958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+44(0)2079460958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+44 (0) 20 7946 0958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "(0)20 7946 0958",
+            "normalized": "+37802079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+1-264-555-0100",
+            "normalized": "+12645550100",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+421 900-123/456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+421 (900) 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "tel:+421900123456",
+            "normalized": "+378421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "abc",
+            "normalized": "abc",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "   ",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+",
+            "normalized": "+",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+0123456789",
+            "normalized": "+0123456789",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "0039 06 1234 5678",
+            "normalized": "+390612345678",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "06 1234 5678",
+            "normalized": "+3780612345678",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "1234567",
+            "normalized": "+3781234567",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "123456",
+            "normalized": "+378123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+123456789012345",
+            "normalized": "+123456789012345",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+1234567890123456",
+            "normalized": "+1234567890123456",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "  +421 900 123 456  ",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+٣٤٥ 900 123 456",
+            "normalized": "+900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "00",
+            "normalized": "+",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "0",
+            "normalized": "+3780",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "0000000000",
+            "normalized": "+00000000",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+421\t900\n123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "378",
+            "input": "+421 ext. 900 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+421 900 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+421900123456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "0900 123 456",
+            "normalized": "+1264900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "900 123 456",
+            "normalized": "+1264900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "00421900123456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+44 (0)20 7946 0958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+44(0)2079460958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+44 (0) 20 7946 0958",
+            "normalized": "+442079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "(0)20 7946 0958",
+            "normalized": "+12642079460958",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+1-264-555-0100",
+            "normalized": "+12645550100",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+421 900-123/456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+421 (900) 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "tel:+421900123456",
+            "normalized": "+1264421900123456",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "abc",
+            "normalized": "abc",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "   ",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+",
+            "normalized": "+",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+0123456789",
+            "normalized": "+0123456789",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "0039 06 1234 5678",
+            "normalized": "+390612345678",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "06 1234 5678",
+            "normalized": "+1264612345678",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "1234567",
+            "normalized": "+12641234567",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "123456",
+            "normalized": "+1264123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+123456789012345",
+            "normalized": "+123456789012345",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+1234567890123456",
+            "normalized": "+1234567890123456",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "  +421 900 123 456  ",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+٣٤٥ 900 123 456",
+            "normalized": "+900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "00",
+            "normalized": "+",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "0",
+            "normalized": "+1264",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "0000000000",
+            "normalized": "+00000000",
+            "valid": false
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+421\t900\n123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "phone",
+            "country_code": "+1-264",
+            "input": "+421 ext. 900 123 456",
+            "normalized": "+421900123456",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "example.com",
+            "normalized": "https://example.com",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "http://example.com",
+            "normalized": "http://example.com",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com/path?q=1#frag",
+            "normalized": "https://example.com/path?q=1#frag",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "ftp://files.example.com",
+            "normalized": "ftp://files.example.com",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "mailto:jane@example.com",
+            "normalized": "https://mailto:jane@example.com",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "javascript:alert(1)",
+            "normalized": "https://javascript:alert(1)",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "HTTPS://EXAMPLE.COM",
+            "normalized": "HTTPS://EXAMPLE.COM",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://exa mple.com",
+            "normalized": "https://exa mple.com",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://localhost:8080",
+            "normalized": "https://localhost:8080",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://127.0.0.1",
+            "normalized": "https://127.0.0.1",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://[::1]:80/",
+            "normalized": "https://[::1]:80/",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://[2001:db8::1]/",
+            "normalized": "https://[2001:db8::1]/",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://münchen.de",
+            "normalized": "https://münchen.de",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://xn--mnchen-3ya.de",
+            "normalized": "https://xn--mnchen-3ya.de",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com:abc",
+            "normalized": "https://example.com:abc",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://-example.com",
+            "normalized": "https://-example.com",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example",
+            "normalized": "https://example",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "custom+scheme://host",
+            "normalized": "custom+scheme://host",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "unknownscheme://example.com",
+            "normalized": "unknownscheme://example.com",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://user:pass@example.com",
+            "normalized": "https://user:pass@example.com",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://user@example.com",
+            "normalized": "https://user@example.com",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com/ü",
+            "normalized": "https://example.com/ü",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com/%zz",
+            "normalized": "https://example.com/%zz",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com/%20",
+            "normalized": "https://example.com/%20",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "//example.com",
+            "normalized": "https:////example.com",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "www.example.com/path",
+            "normalized": "https://www.example.com/path",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com.",
+            "normalized": "https://example.com.",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://a_b.example.com",
+            "normalized": "https://a_b.example.com",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://ex!ample.com",
+            "normalized": "https://ex!ample.com",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://ex$ample.com",
+            "normalized": "https://ex$ample.com",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://exa$mple",
+            "normalized": "https://exa$mple",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://例子.测试",
+            "normalized": "https://例子.测试",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com/?a[]=1",
+            "normalized": "https://example.com/?a[]=1",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com/#a/b?c",
+            "normalized": "https://example.com/#a/b?c",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com:8080/path",
+            "normalized": "https://example.com:8080/path",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://999.999.999.999",
+            "normalized": "https://999.999.999.999",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://1.2.3",
+            "normalized": "https://1.2.3",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "  example.com  ",
+            "normalized": "https://example.com",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://",
+            "normalized": "https://",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com/path with space",
+            "normalized": "https://example.com/path with space",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "git+ssh://example.com/repo",
+            "normalized": "git+ssh://example.com/repo",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "ssh://git@example.com:22/repo",
+            "normalized": "ssh://git@example.com:22/repo",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com\\path",
+            "normalized": "https://example.com\\path",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://ex%41mple.com",
+            "normalized": "https://ex%41mple.com",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "HtTp://Example.Com",
+            "normalized": "HtTp://Example.Com",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "normalized": "https://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://a.b.c.d.e.f.example",
+            "normalized": "https://a.b.c.d.e.f.example",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.co\\u{0301}m",
+            "normalized": "https://example.co\\u{0301}m",
+            "valid": false
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://xn--.com",
+            "normalized": "https://xn--.com",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com/~user/(1);x=2",
+            "normalized": "https://example.com/~user/(1);x=2",
+            "valid": true
+        },
+        {
+            "kind": "url",
+            "country_code": null,
+            "input": "https://example.com/ ",
+            "normalized": "https://example.com/ ",
+            "valid": false
+        },
+        {
+            "kind": "address",
+            "country_code": null,
+            "input": "  12 Main St  ",
+            "normalized": "12 Main St",
+            "valid": true
+        },
+        {
+            "kind": "address",
+            "country_code": null,
+            "input": "",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "address",
+            "country_code": null,
+            "input": "   ",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "address",
+            "country_code": null,
+            "input": "12 Main St\nBratislava",
+            "normalized": "12 Main St\nBratislava",
+            "valid": true
+        },
+        {
+            "kind": "address",
+            "country_code": null,
+            "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "normalized": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "valid": true
+        },
+        {
+            "kind": "address",
+            "country_code": null,
+            "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "normalized": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "valid": false
+        },
+        {
+            "kind": "address",
+            "country_code": null,
+            "input": "žžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžž",
+            "normalized": "žžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžž",
+            "valid": true
+        },
+        {
+            "kind": "address",
+            "country_code": null,
+            "input": "žžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžž",
+            "normalized": "žžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžžž",
+            "valid": false
+        },
+        {
+            "kind": "social",
+            "country_code": null,
+            "input": "@handle",
+            "normalized": "@handle",
+            "valid": true
+        },
+        {
+            "kind": "social",
+            "country_code": null,
+            "input": " https://social.example/jane ",
+            "normalized": "https://social.example/jane",
+            "valid": true
+        },
+        {
+            "kind": "social",
+            "country_code": null,
+            "input": "",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "custom",
+            "country_code": null,
+            "input": "note",
+            "normalized": "note",
+            "valid": true
+        },
+        {
+            "kind": "custom",
+            "country_code": null,
+            "input": "\t\u0000trimmed\u000b\n",
+            "normalized": "trimmed",
+            "valid": true
+        },
+        {
+            "kind": "custom",
+            "country_code": null,
+            "input": "",
+            "normalized": "",
+            "valid": false
+        },
+        {
+            "kind": "custom",
+            "country_code": null,
+            "input": " ",
+            "normalized": " ",
+            "valid": true
+        }
+    ]
+}
