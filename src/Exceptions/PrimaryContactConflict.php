@@ -8,7 +8,7 @@ final class PrimaryContactConflict extends ContactException
 {
     public static function requiresOwner(): self
     {
-        return new self('A primary contact must belong to an owner.');
+        return new self(__('contacts::errors.primary_requires_owner'));
     }
 
     /**
@@ -17,6 +17,6 @@ final class PrimaryContactConflict extends ContactException
      */
     public static function trashed(): self
     {
-        return new self('A deleted contact cannot be primary.');
+        return new self(__('contacts::errors.primary_trashed'));
     }
 }

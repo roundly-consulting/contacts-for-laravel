@@ -12,11 +12,11 @@ final class RelationshipException extends ContactException
 {
     public static function unknownKind(string $kind): self
     {
-        return new self(sprintf('Unknown relationship kind [%s].', $kind));
+        return new self(__('contacts::errors.unknown_relationship_kind', ['kind' => $kind]));
     }
 
     public static function toSelf(): self
     {
-        return new self('A contact cannot be related to itself.');
+        return new self(__('contacts::errors.related_to_self'));
     }
 }

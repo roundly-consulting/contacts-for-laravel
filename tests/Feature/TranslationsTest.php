@@ -3,6 +3,8 @@
 declare(strict_types=1);
 
 use Illuminate\Support\Arr;
+use RoundlyConsulting\Contacts\Exceptions\PrimaryContactConflict;
+use RoundlyConsulting\Contacts\Exceptions\RelationshipException;
 
 dataset('translation files', ['errors', 'types']);
 
@@ -43,4 +45,20 @@ it('serves slovak through the package namespace', function (): void {
 
     expect(trans('contacts::errors.invalid_value', ['type' => 'email']))->toBe('The given value is not a valid email contact.')
         ->and(trans('contacts::types.url'))->toBe('Website');
+});
+
+it('translates the primary and relationship conflicts', function (): void {
+    app()->setLocale('sk');
+
+    expect(PrimaryContactConflict::requiresOwner()->getMessage())->toBe('Primárny kontakt musí patriť vlastníkovi.')
+        ->and(PrimaryContactConflict::trashed()->getMessage())->toBe('Odstránený kontakt nemôže byť primárny.')
+        ->and(RelationshipException::unknownKind('spouse')->getMessage())->toBe('Neznámy druh vzťahu [spouse].')
+        ->and(RelationshipException::toSelf()->getMessage())->toBe('Kontakt nemôže byť vo vzťahu sám so sebou.');
+
+    app()->setLocale('en');
+
+    expect(PrimaryContactConflict::requiresOwner()->getMessage())->toBe('A primary contact must belong to an owner.')
+        ->and(PrimaryContactConflict::trashed()->getMessage())->toBe('A deleted contact cannot be primary.')
+        ->and(RelationshipException::unknownKind('spouse')->getMessage())->toBe('Unknown relationship kind [spouse].')
+        ->and(RelationshipException::toSelf()->getMessage())->toBe('A contact cannot be related to itself.');
 });

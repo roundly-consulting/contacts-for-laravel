@@ -9,4 +9,8 @@ return [
     'verification_expired' => 'Platnosť overovacieho kódu vypršala.',
     'verification_attempts_exceeded' => 'Príliš veľa nesprávnych pokusov o overenie. Vyžiadajte si nový kód.',
     'not_owned' => 'Kontakt nepatrí zadanému vlastníkovi.',
+    'primary_requires_owner' => 'Primárny kontakt musí patriť vlastníkovi.',
+    'primary_trashed' => 'Odstránený kontakt nemôže byť primárny.',
+    'unknown_relationship_kind' => 'Neznámy druh vzťahu [:kind].',
+    'related_to_self' => 'Kontakt nemôže byť vo vzťahu sám so sebou.',
 ];

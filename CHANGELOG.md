@@ -6,6 +6,12 @@ All notable changes to `contacts-for-laravel` are documented in this file. The f
 
 ## Unreleased
 
+### Changed
+
+- `PrimaryContactConflict` and `RelationshipException` messages are translated (new keys
+  `contacts::errors.primary_requires_owner`, `primary_trashed`, `unknown_relationship_kind`,
+  `related_to_self`; en, sk). The English text is unchanged.
+
 ## 2.1.0 - 2026-11-11
 
 ### Added
