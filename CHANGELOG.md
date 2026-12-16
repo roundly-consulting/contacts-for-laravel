@@ -6,13 +6,18 @@ All notable changes to `contacts-for-laravel` are documented in this file. The f
 
 ## Unreleased
 
+## 2.2.0 - 2026-12-16
+
+### Added
+
+- Translation keys `contacts::errors.contact_not_found` and `unsupported_owner_key` (en, sk), shared
+  with the Rust twin, which reports both cases itself.
+
 ### Changed
 
 - `PrimaryContactConflict` and `RelationshipException` messages are translated (new keys
   `contacts::errors.primary_requires_owner`, `primary_trashed`, `unknown_relationship_kind`,
   `related_to_self`; en, sk). The English text is unchanged.
-- Translation keys `contacts::errors.contact_not_found` and `unsupported_owner_key` (en, sk), shared
-  with the Rust twin, which reports both cases itself.
 
 ## 2.1.0 - 2026-11-11
 
